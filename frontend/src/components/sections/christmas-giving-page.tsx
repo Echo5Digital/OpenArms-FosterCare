@@ -20,7 +20,8 @@ const playfair = Playfair_Display({
   display: "swap",
 });
 
-const bannerAlt = "Open Arms Foster Care logo framed by Christmas tree branches, lights, gifts and ornaments";
+// Decorative frame only on desktop (the logo is a separate image now); the portrait banner still carries the logo.
+const bannerAlt = "Christmas tree branches, lights, gifts and ornaments framing the page";
 
 /**
  * Christmas Giving 2026 landing page. Sections are added here one at a time, in page order.
@@ -32,9 +33,11 @@ export function ChristmasGivingPage() {
   const {
     props: { srcSet: portraitSrcSet },
   } = getImageProps({ ...common, src: "/Open Arms Christmas Glow.jpeg", width: 900, height: 1600 });
+  // A copy of the wide banner with the logo painted out: the logo is drawn by the hero as its own element instead, so
+  // it can be placed independently of however the banner happens to be cropped.
   const { props: wide } = getImageProps({
     ...common,
-    src: "/OpenArms Foster Care Christmas Banner.jpeg",
+    src: "/christmas-banner-plain.jpeg",
     width: 1500,
     height: 844,
     loading: "eager",

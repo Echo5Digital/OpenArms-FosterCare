@@ -33,8 +33,18 @@ export function ChristmasHero() {
   return (
     <section className="relative px-6 pb-[150px] pt-[34px] lg:pt-[6.625rem] max-[900px]:pb-[120px] max-[900px]:pt-[calc(40vw_+_14px)] max-[600px]:px-[18px] max-[600px]:pb-[100px] max-[600px]:pt-[calc(40vw_+_10px)]">
       <div className="relative z-[2] mx-auto grid max-w-[1280px] grid-cols-[270px_1fr_430px] items-center gap-[34px] max-[1280px]:grid-cols-[250px_1fr_380px] max-[1160px]:grid-cols-[200px_1fr_340px] max-[1160px]:gap-6 max-[900px]:max-w-[600px] max-[900px]:grid-cols-1 max-[900px]:gap-[30px] max-[600px]:gap-6">
-        {/* the banner's logo sits here */}
-        <div aria-hidden="true" className="min-h-2.5 max-[900px]:hidden" />
+        {/* The festive logo. It used to be painted into the banner, which tied it to the banner's crop and dragged it
+            over the donation card on tall or wide screens; as its own element it stays put in this column. Hidden up
+            to 900px, where the portrait banner still carries its own logo. */}
+        <div className="min-h-2.5 max-[900px]:hidden">
+          <img
+            src="/christmas-logo.png"
+            alt="Open Arms Foster Care"
+            width={640}
+            height={640}
+            className="block w-full max-w-[270px] max-[1160px]:max-w-[210px]"
+          />
+        </div>
 
         <div className="text-left text-white max-[900px]:text-center">
           <p
