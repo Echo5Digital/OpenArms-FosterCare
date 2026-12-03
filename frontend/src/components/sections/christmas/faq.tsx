@@ -7,6 +7,11 @@ import { christmasFaqs } from "./faqs";
 import { useScrollReveal } from "./use-scroll-reveal";
 import styles from "./reveal.module.css";
 
+const TREE_ALT = {
+  left: "Decorated Christmas tree with a gold star and red and gold gifts at its base",
+  right: "Decorated Christmas tree with a gold star and wrapped gifts at its base",
+};
+
 /**
  * One half of the banner picture (a white banner with a decorated tree and gift pile at each end). Each half shows
  * only its own end, so the two trees can slide in separately from the page edges.
@@ -16,7 +21,7 @@ function TreeHalf({ side }: { side: "left" | "right" }) {
     <div data-tree={side} className={`absolute bottom-0 w-1/2 overflow-hidden ${side === "left" ? "left-0" : "right-0"}`}>
       <Image
         src="/openarms-christmasfaq.jpeg"
-        alt=""
+        alt={TREE_ALT[side]}
         width={1500}
         height={500}
         sizes="100vw"

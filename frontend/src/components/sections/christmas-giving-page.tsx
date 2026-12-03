@@ -20,21 +20,23 @@ const playfair = Playfair_Display({
   display: "swap",
 });
 
+const bannerAlt = "Open Arms Foster Care logo framed by Christmas tree branches, lights, gifts and ornaments";
+
 /**
  * Christmas Giving 2026 landing page. Sections are added here one at a time, in page order.
  */
 export function ChristmasGivingPage() {
   // Festive banner: the wide one on desktop, the portrait one up to 900px wide. A <picture> so the browser downloads
   // only the one it needs; it is the first thing on screen, so it loads with high priority.
-  const common = { alt: "", sizes: "100vw" };
+  const common = { alt: bannerAlt, sizes: "100vw" };
   const {
     props: { srcSet: portraitSrcSet },
   } = getImageProps({ ...common, src: "/Open Arms Christmas Glow.jpeg", width: 900, height: 1600 });
   const { props: wide } = getImageProps({
     ...common,
-    src: "/Open Arms Festive Christmas Banner.jpeg",
+    src: "/OpenArms Foster Care Christmas Banner.jpeg",
     width: 1500,
-    height: 804,
+    height: 844,
     loading: "eager",
     fetchPriority: "high",
   });
@@ -49,7 +51,7 @@ export function ChristmasGivingPage() {
           <source media="(max-width: 900px)" srcSet={portraitSrcSet} sizes="100vw" />
           <img
             {...wide}
-            alt=""
+            alt={bannerAlt}
             className="absolute inset-0 size-full object-cover object-center max-[900px]:bottom-auto max-[900px]:h-auto"
           />
         </picture>

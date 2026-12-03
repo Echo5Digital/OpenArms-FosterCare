@@ -13,14 +13,26 @@ export function ChristmasHero() {
   const videoRef = useRef<HTMLVideoElement>(null);
   const [playing, setPlaying] = useState(false);
 
+  function play() {
+    videoRef.current?.play().catch(() => {});
+  }
+
+  function toggle() {
+    const video = videoRef.current;
+    if (!video) return;
+    if (video.paused) play();
+    else video.pause();
+  }
+
+  // the "Watch the Campaign Video" button: bring the video into view and start it (the visitor asked for it)
   function startVideo() {
     boxRef.current?.scrollIntoView({ behavior: "smooth", block: "center" });
-    videoRef.current?.play().catch(() => {});
+    play();
   }
 
   return (
     <section className="relative px-6 pb-[150px] pt-[34px] lg:pt-[6.625rem] max-[900px]:pb-[120px] max-[900px]:pt-[calc(40vw_+_14px)] max-[600px]:px-[18px] max-[600px]:pb-[100px] max-[600px]:pt-[calc(40vw_+_10px)]">
-      <div className="relative z-[2] mx-auto grid max-w-[1200px] grid-cols-[250px_1fr_360px] items-center gap-[34px] max-[1100px]:grid-cols-[200px_1fr_300px] max-[1100px]:gap-6 max-[900px]:max-w-[600px] max-[900px]:grid-cols-1 max-[900px]:gap-[30px] max-[600px]:gap-6">
+      <div className="relative z-[2] mx-auto grid max-w-[1280px] grid-cols-[270px_1fr_430px] items-center gap-[34px] max-[1280px]:grid-cols-[250px_1fr_380px] max-[1160px]:grid-cols-[200px_1fr_340px] max-[1160px]:gap-6 max-[900px]:max-w-[600px] max-[900px]:grid-cols-1 max-[900px]:gap-[30px] max-[600px]:gap-6">
         {/* the banner's logo sits here */}
         <div aria-hidden="true" className="min-h-2.5 max-[900px]:hidden" />
 
@@ -76,32 +88,50 @@ export function ChristmasHero() {
             ref={boxRef}
             className="relative aspect-[16/11] overflow-hidden rounded-[14px] border-[3px] border-[rgba(243,213,140,.85)] bg-black shadow-[0_0_0_1px_rgba(0,0,0,.3),0_18px_40px_rgba(0,0,0,.5),0_0_30px_rgba(255,214,130,.25)] max-[900px]:mx-auto max-[900px]:w-full max-[600px]:aspect-[16/10] max-[600px]:rounded-xl max-[600px]:border-2"
           >
+            {/* no autoplay and no browser control bar: it starts from the play or Watch button and a click on the video
+                (or the pause button) pauses it */}
             <video
               ref={videoRef}
-              controls
               preload="metadata"
               playsInline
+              aria-label="Open Arms Christmas Giving 2026 campaign video"
+              onClick={toggle}
               onPlay={() => setPlaying(true)}
               onPause={() => setPlaying(false)}
               onEnded={() => setPlaying(false)}
-              className="m-0 block size-full bg-black object-cover"
+              className="m-0 block size-full cursor-pointer bg-black object-cover"
             >
               {/* #t=0.5 makes the browser show a frame of the video as its cover before it is played */}
               <source src="/Open%20holiday%20giving.mp4#t=0.5" type="video/mp4" />
               Your browser does not support the video tag.
             </video>
+            {/* paused (or finished): the big play button in the middle */}
             <button
               type="button"
-              onClick={startVideo}
+              onClick={play}
               aria-label="Play campaign video"
-              aria-hidden={playing}
-              tabIndex={playing ? -1 : 0}
-              className={`absolute left-1/2 top-[44%] z-[3] flex size-[74px] -translate-x-1/2 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border-[3px] border-white bg-white/[.18] p-0 backdrop-blur-[3px] transition-[scale,background-color] duration-200 hover:scale-[1.08] hover:bg-white/30 max-[600px]:size-[60px] ${
+              inert={playing}
+              className={`absolute left-1/2 top-[42%] z-[3] flex size-20 -translate-x-1/2 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border-[3px] border-white bg-white/[.18] p-0 backdrop-blur-[3px] transition-[scale,background-color,opacity] duration-200 hover:scale-[1.08] hover:bg-white/30 max-[600px]:size-[60px] ${
                 playing ? "pointer-events-none opacity-0" : ""
               }`}
             >
               <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true" className="ml-[5px] size-7 max-[600px]:size-[22px]">
                 <path d="M5 3l16 9-16 9z" />
+              </svg>
+            </button>
+            {/* playing: a small pause button in the corner, the only control */}
+            <button
+              type="button"
+              onClick={toggle}
+              aria-label="Pause campaign video"
+              inert={!playing}
+              className={`absolute bottom-3.5 right-3.5 z-[3] flex size-11 cursor-pointer items-center justify-center rounded-full border-2 border-white/85 bg-black/40 p-0 backdrop-blur-[3px] transition-[scale,background-color,opacity] duration-200 hover:scale-[1.08] hover:bg-black/60 max-[600px]:bottom-2.5 max-[600px]:right-2.5 max-[600px]:size-10 ${
+                playing ? "" : "pointer-events-none opacity-0"
+              }`}
+            >
+              <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true" className="size-5">
+                <rect x="6" y="5" width="4" height="14" rx="1" />
+                <rect x="14" y="5" width="4" height="14" rx="1" />
               </svg>
             </button>
           </div>

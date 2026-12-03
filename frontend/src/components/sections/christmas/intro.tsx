@@ -19,10 +19,10 @@ const SHARE = {
 };
 
 const ICON = {
-  hands: "/Festive Giving Icon Collection qqqqq.png",
-  gift: "/Festive Giving Icon Collection qq.png",
-  bells: "/Festive Giving Icon Collection q.png",
-  people: "/Festive Giving Icon Collection qqqq.png",
+  hands: { src: "/Festive Giving Icon Collection qqqqq.png", alt: "Gold hands holding a heart" },
+  gift: { src: "/Festive Giving Icon Collection qq.png", alt: "Wrapped gift box with a red ribbon" },
+  bells: { src: "/Festive Giving Icon Collection q.png", alt: "Golden Christmas bells with a red bow" },
+  people: { src: "/Festive Giving Icon Collection qqqq.png", alt: "Gold figures of people gathered around a red heart" },
 };
 
 const cardLink =
@@ -53,12 +53,21 @@ async function copyText(text: string) {
  * Icon in a fixed-size frame. The PNGs have a lot of empty transparent space around the drawing, so the picture is
  * drawn at 190% of the frame and centred, which crops that space away.
  */
-function Icon({ src, kind, className }: { src: string; kind: "card" | "quote"; className: string }) {
+function Icon({
+  icon,
+  kind,
+  className,
+}: {
+  icon: { src: string; alt: string };
+  kind: "card" | "quote";
+  className: string;
+}) {
   return (
-    <span data-icon={kind} className={`relative block flex-none overflow-hidden ${className}`}>
+    // next to a heading that already says it, so screen readers skip it; the alt text is for search engines
+    <span data-icon={kind} aria-hidden="true" className={`relative block flex-none overflow-hidden ${className}`}>
       <Image
-        src={src}
-        alt=""
+        src={icon.src}
+        alt={icon.alt}
         width={732}
         height={738}
         sizes="184px"
@@ -76,7 +85,7 @@ function Card({
   animate,
   children,
 }: {
-  icon: string;
+  icon: { src: string; alt: string };
   title: string;
   text: string;
   index: number;
@@ -90,7 +99,7 @@ function Card({
       style={animate ? { transitionDelay: `${index * 0.12}s` } : undefined}
       className="flex items-start gap-4 rounded-[14px] border border-[#eadfca] bg-white px-[22px] py-6 shadow-[0_6px_18px_rgba(60,40,10,.08)] transition-[translate,box-shadow] duration-[250ms] hover:-translate-y-1 hover:shadow-[0_14px_30px_rgba(60,40,10,.14)] max-[600px]:gap-3.5 max-[600px]:px-[18px] max-[600px]:py-5"
     >
-      <Icon src={icon} kind="card" className="-mt-1 size-[84px] max-[600px]:size-[72px]" />
+      <Icon icon={icon} kind="card" className="-mt-1 size-[84px] max-[600px]:size-[72px]" />
       <div>
         <h4
           className={`${playfairFont} mb-2 mt-0.5 text-[21px] font-bold leading-[1.25] text-[#1b1b1b] max-[600px]:text-[19px]`}
@@ -142,7 +151,8 @@ export function ChristmasIntro() {
     >
       <Image
         src="/openarmsfostercare-background.jpeg"
-        alt=""
+        alt="Soft golden Christmas background with wrapped gifts, gold ornaments and pine branches"
+        aria-hidden="true"
         fill
         sizes="100vw"
         className="object-cover object-center max-[600px]:object-top"
@@ -174,7 +184,7 @@ export function ChristmasIntro() {
             data-reveal="right"
             className="relative flex items-center gap-[22px] overflow-hidden rounded-[14px] border border-[#e6d3ad] bg-[linear-gradient(135deg,#f6ecd9_0%,#efe1c4_100%)] px-8 py-[26px] shadow-[0_10px_26px_rgba(120,90,30,.12)] after:absolute after:-right-[30px] after:-top-[30px] after:size-[120px] after:rounded-full after:bg-[radial-gradient(circle,rgba(200,22,31,.12),transparent_70%)] after:content-[''] max-[600px]:gap-3.5 max-[600px]:px-[18px] max-[600px]:py-5"
           >
-            <Icon src={ICON.hands} kind="quote" className="size-24 max-[600px]:size-[76px]" />
+            <Icon icon={ICON.hands} kind="quote" className="size-24 max-[600px]:size-[76px]" />
             <p
               className={`${playfairFont} text-[clamp(20px,2vw,25px)] font-semibold italic leading-[1.4] text-[#1f2a24] max-[600px]:text-[19px]`}
             >

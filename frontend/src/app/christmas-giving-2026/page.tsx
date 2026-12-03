@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
-import { pageSchema } from "@/lib/schema";
-import { christmasFaqs } from "@/components/sections/christmas/faqs";
+import { christmasKeywords, christmasPageSchema } from "@/components/sections/christmas/schema";
 import { ChristmasGivingPage as ChristmasGivingContent } from "@/components/sections/christmas-giving-page";
 
 const title = "Christmas Giving 2026 – Open Arms Foster Care";
@@ -11,24 +10,13 @@ export const metadata: Metadata = {
   // the full title already carries the brand, so skip the "| Open Arms Foster Care" suffix from the layout template
   title: { absolute: title },
   description,
-  keywords: [
-    "Christmas donations for foster children",
-    "foster care Christmas gifts",
-    "holiday giving campaign",
-    "support foster children",
-  ],
+  keywords: christmasKeywords,
   alternates: { canonical: "/christmas-giving-2026" },
   openGraph: { title, description, url: "/christmas-giving-2026" },
 };
 
 export default function ChristmasGiving2026Page() {
-  const schema = pageSchema({
-    path: "/christmas-giving-2026",
-    name: title,
-    description,
-    breadcrumb: "Christmas Giving 2026",
-    faqs: christmasFaqs,
-  });
+  const schema = christmasPageSchema({ title, description });
 
   return (
     <>

@@ -62,7 +62,7 @@ export function ChristmasImpact() {
         >
           <Image
             src="/Christmas Gift with Heartfelt Giving.png"
-            alt=""
+            alt="Kraft-paper gift box with a red bow and an Open Arms Foster Care tag, beside glowing Christmas lights"
             fill
             sizes="100vw"
             className="object-cover object-center max-[960px]:object-[3%_50%]"

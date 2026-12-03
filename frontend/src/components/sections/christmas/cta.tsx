@@ -23,7 +23,7 @@ export function ChristmasCta() {
         <div aria-hidden="true" data-bg className="absolute inset-0 overflow-hidden max-[900px]:hidden">
           <Image
             src="/Festive Christmas Lantern and Gifts.png"
-            alt=""
+            alt="Gold-wrapped gifts with red ribbons and a glowing lantern, framed by pine branches, red berries and Christmas lights"
             fill
             sizes="100vw"
             className="object-cover object-center"
@@ -35,7 +35,7 @@ export function ChristmasCta() {
           <div className="absolute inset-y-0 left-0 w-1/2 [-webkit-mask-image:linear-gradient(to_right,#000_55%,transparent)] [mask-image:linear-gradient(to_right,#000_55%,transparent)]">
             <Image
               src="/Festive Christmas Lantern and Gifts.png"
-              alt=""
+              alt="Gold-wrapped gifts with red ribbons, a red ornament and pine branches"
               fill
               sizes="960px"
               className="object-cover object-left"
@@ -44,7 +44,7 @@ export function ChristmasCta() {
           <div className="absolute inset-y-0 right-0 w-1/2 [-webkit-mask-image:linear-gradient(to_left,#000_55%,transparent)] [mask-image:linear-gradient(to_left,#000_55%,transparent)]">
             <Image
               src="/Festive Christmas Lantern and Gifts.png"
-              alt=""
+              alt="Glowing gold lantern with a lit candle, pine branches and red berries"
               fill
               sizes="960px"
               className="object-cover object-right"
