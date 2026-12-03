@@ -1,0 +1,84 @@
+/*
+ * "A community that gives back" section: the photo shadow and hover zoom, and the scroll-in animations, which run on
+ * every screen size. use-scroll-reveal adds the "on" class (never for visitors who ask for less motion, and not
+ * without JavaScript, so the section is always readable); elements marked data-reveal get data-in when they scroll
+ * into view, and the rules below do the rest. Each transition is set on the "in" state only, so hiding things when the
+ * page loads is instant. --d is the start delay set on each part. Kept here, not in the global stylesheet, so
+ * removing the campaign page removes it too.
+ */
+
+.photo {
+  box-shadow: 0 12px 32px rgba(40, 50, 40, 0.14);
+}
+
+@media (hover: hover) {
+  .img {
+    transition: scale 0.7s ease;
+  }
+  .photo:hover .img {
+    scale: 1.05;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* kicker and paragraph rise into place */
+  .on [data-fx="up"] {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  .on [data-in] [data-fx="up"] {
+    opacity: 1;
+    transform: none;
+    transition:
+      opacity 0.8s ease var(--d, 0s),
+      transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d, 0s);
+  }
+
+  /* the two lines of the heading slide up out of their own masks */
+  .on [data-line] {
+    transform: translateY(120%);
+  }
+  .on [data-in] [data-line] {
+    transform: none;
+    transition: transform 1s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d, 0s);
+  }
+
+  /* the gold line draws from left to right */
+  .on [data-fx="draw"] {
+    transform: scaleX(0);
+  }
+  .on [data-in] [data-fx="draw"] {
+    transform: none;
+    transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d, 0s);
+  }
+
+  /* photos: each is unmasked from the bottom up while it rises and its picture settles from a slight zoom; the shadow
+     comes in last so it never shows around an empty frame */
+  .on .photo {
+    box-shadow: none;
+  }
+  .on [data-in].photo {
+    box-shadow: 0 12px 32px rgba(40, 50, 40, 0.14);
+    transition: box-shadow 0.9s ease calc(var(--d, 0s) + 0.7s);
+  }
+  .on .frame {
+    clip-path: inset(100% 0 0 0 round 16px);
+    transform: translateY(32px);
+  }
+  .on [data-in] .frame {
+    clip-path: inset(0 0 0 0 round 16px);
+    transform: none;
+    transition:
+      clip-path 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d, 0s),
+      transform 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d, 0s);
+  }
+  .on .img {
+    transform: scale(1.18);
+  }
+  .on [data-in] .img {
+    transform: none;
+    transition:
+      transform 1.6s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d, 0s),
+      scale 0.7s ease;
+  }
+}
