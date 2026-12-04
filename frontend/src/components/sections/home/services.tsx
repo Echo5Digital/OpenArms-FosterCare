@@ -11,11 +11,11 @@ const services: { title: string; href: string; image: string; alt: string; posit
     position: "object-[center_25%]",
   },
   {
-    title: "Therapeutic Foster Care",
-    href: "/therapeutic-foster-care-agency",
-    image: "/rfjs.jpeg",
-    alt: "A man with glasses resting a comforting arm on the shoulder of a boy who looks down, seated together in an office",
-    position: "object-[center_12%]",
+    title: "Support for School Staff",
+    href: "/support-for-school-staff",
+    image: "/girl-holding-black-plane-table-90kb.jpg",
+    alt: "A teacher leaning over a classroom desk to help a girl holding a clipboard, with a younger girl beside them",
+    position: "object-[center_30%]",
   },
   {
     title: "Post-Placement Therapy",
@@ -25,11 +25,11 @@ const services: { title: string; href: string; image: string; alt: string; posit
     position: "object-[center_25%]",
   },
   {
-    title: "Support for School Staff",
-    href: "/support-for-school-staff",
-    image: "/girl-holding-black-plane-table-90kb.jpg",
-    alt: "A teacher leaning over a classroom desk to help a girl holding a clipboard, with a younger girl beside them",
-    position: "object-[center_30%]",
+    title: "Therapeutic Foster Care",
+    href: "/therapeutic-foster-care-agency",
+    image: "/rfjs.jpeg",
+    alt: "A man with glasses resting a comforting arm on the shoulder of a boy who looks down, seated together in an office",
+    position: "object-[center_12%]",
   },
 ];
 

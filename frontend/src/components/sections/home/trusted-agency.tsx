@@ -3,9 +3,9 @@ import { HoverPrefetchLink as Link } from "@/components/ui/hover-prefetch-link";
 import { siteConfig } from "@/lib/site-config";
 
 const highlights = [
-  "Comprehensive trauma-informed training.",
-  "Counseling services to support foster families.",
-  "Local offices in Oklahoma City, Tulsa, and Lawton for easy access.",
+  "Comprehensive training and guidance for foster parents.",
+  "Ongoing support and resources for foster families.",
+  "Local offices in Oklahoma City, Tulsa and Lawton for accessible assistance.",
 ];
 
 /**
@@ -23,11 +23,10 @@ export function TrustedAgency() {
         <span aria-hidden className="mt-5 block h-px w-full max-w-[27rem] bg-white/70" />
 
         <p className="mt-7 max-w-[44rem] text-pretty text-base leading-[1.75] text-white sm:text-[1.05rem]">
-          We focus on <strong className="font-bold">therapeutic foster care</strong>,{" "}
-          <strong className="font-bold">supportive foster care</strong> and{" "}
-          <strong className="font-bold">intensive treatment family care</strong> to ensure children receive the best
-          emotional, behavioral, and social support. Our experienced team offers personalized guidance to help foster
-          parents thrive in their roles.
+          At Open Arms Foster Care, we help children find safe, supportive and nurturing homes while guiding foster
+          parents through every step of their fostering journey. From training and licensing to placement and ongoing
+          assistance, our experienced team provides the resources and personalized guidance foster families need. We
+          also offer specialized therapeutic foster care for children who require additional support.
         </p>
 
         <ul className="mt-5 space-y-2">

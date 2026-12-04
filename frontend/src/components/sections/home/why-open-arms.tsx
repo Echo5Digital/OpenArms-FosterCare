@@ -3,8 +3,8 @@ import { Reveal } from "@/components/ui/reveal";
 
 const reasons = [
   {
-    title: "Expertise in Therapeutic Foster Care",
-    body: "We specialize in therapeutic foster care in Oklahoma City, providing services for children who have experienced trauma. Our program is designed to help children heal emotionally, socially, and psychologically, using therapy and support from our experienced team of professionals.",
+    title: "Expertise in Foster Care",
+    body: "We are dedicated to providing quality foster care in Oklahoma City, helping children find safe, stable and nurturing homes. Our team works closely with foster parents to provide guidance, resources and ongoing support throughout the fostering journey. In addition to general foster care, we also offer specialized therapeutic foster care for children who need additional support.",
   },
   {
     title: "Comprehensive Emergency Foster Care Services",

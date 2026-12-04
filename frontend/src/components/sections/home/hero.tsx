@@ -99,10 +99,11 @@ export function Hero() {
             </h1>
 
             <p className="mt-6 max-w-[38rem] text-pretty text-[1.02rem] leading-relaxed text-cream/85 sm:mt-7 sm:text-[1.1rem]">
-              Open Arms Foster Care is a Therapeutic Foster care agency based in Oklahoma City, with additional
-              offices in Tulsa and Lawton. We help Oklahoma families become foster parents and stay supported every
-              step of the way, from training and licensing through placement and beyond, including specialized
-              therapeutic foster care for children with higher needs.
+              Open Arms Foster Care is a foster care agency based in Oklahoma City, with additional offices in Tulsa
+              and Lawton. We help Oklahoma families become foster parents and provide guidance and support every step
+              of the way, from training and licensing through placement and beyond. Our goal is to help children find
+              safe, nurturing and supportive homes while equipping foster families with the resources they need to make
+              a positive difference in children&apos;s lives.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-4 sm:mt-9">
