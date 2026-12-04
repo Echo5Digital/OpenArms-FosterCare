@@ -88,10 +88,10 @@ export const mainNav: NavItem[] = [
     href: "/therapeutic-foster-care-agency",
     menu: "services",
     children: [
-      { label: "Therapeutic Foster Care", href: "/therapeutic-foster-care-agency" },
+      { label: "Support for School Staff", href: "/support-for-school-staff" },
       { label: "Foster Parent Training", href: "/foster-parent-training" },
       { label: "Post-Placement Therapy", href: "/post-placement-therapy" },
-      { label: "Support for School Staff", href: "/support-for-school-staff" },
+      { label: "Therapeutic Foster Care", href: "/therapeutic-foster-care-agency" },
     ],
   },
   { label: "Referrals", href: "/referrals" },
