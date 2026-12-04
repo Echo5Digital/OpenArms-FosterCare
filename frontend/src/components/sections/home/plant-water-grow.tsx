@@ -20,7 +20,7 @@ export function PlantWaterGrow() {
             Growth Starts Here
           </span>
 
-          <p className="mt-7 max-w-md text-lg leading-[1.8] text-cream/75">
+          <p className="mt-7 max-w-md text-xl leading-[1.8] text-cream/75">
             At Open Arms Fostercare, we believe every child deserves a safe and loving home. Watch this video to
             understand what foster care is, how the process works, and how you can make a difference in a child's
             life.
