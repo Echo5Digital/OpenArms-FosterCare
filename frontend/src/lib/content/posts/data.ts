@@ -7,6 +7,873 @@ import type { BlogPost } from "./types";
  */
 export const posts: BlogPost[] = [
   {
+    slug: "what-should-foster-parents-know-about-a-childs-first-nigh-in-their-foster-home",
+    title: "What Should Foster Parents Know About a Child’s First Night in Their Foster Home?",
+    metaTitle: "What Should Foster Parents Know About a Child’s First Night in Their Foster Home? - Open Arms Foster Care",
+    metaDescription:
+      "A child’s first night in a foster home can be a significant moment for both the child and the foster family. While caregivers may spend days preparing a bedroom, arranging supplies, and learning about the child, the child may arrive with very little understanding of what will happen next.",
+    datePublished: "2026-11-27",
+    dateModified: "2026-11-27",
+    excerpt:
+      "A child’s first night in a foster home can be a significant moment for both the child and the foster family. While caregivers may spend…..",
+    image: "/little-boy-sleeping-his-mother-scaled.jpg",
+    tags: [],
+    body: [
+      {
+        type: "p",
+        text: "A child’s first night in a foster home can be a significant moment for both the child and the foster family. While caregivers may spend days preparing a bedroom, arranging supplies, and learning about the child, the child may arrive with very little understanding of what will happen next.",
+      },
+      {
+        type: "p",
+        text: "For some children, the first evening may be quiet and uneventful. Others may cry, refuse to sleep, ask repeatedly about their parents, or seem unusually withdrawn. These reactions are not necessarily signs that the placement is going wrong. A child entering foster care may be experiencing several changes at once, including separation from familiar people, surroundings, routines, and belongings.",
+      },
+      {
+        type: "p",
+        text: "The most important thing foster parents can offer on the first night is not a perfect welcome. It is a calm, safe environment where the child does not feel pressured to adjust immediately.",
+      },
+      {
+        type: "cta",
+        eyebrow: "Open Arms Foster Care",
+        title: "Helping Children and Foster Families Thrive",
+        text: "Open Arms plants seeds of hope, waters them with truth and love, and trusts God to grow them in His time. Our team walks alongside every foster family every step of the way.",
+        label: "Start Your Journey",
+        href: "/contact-us",
+      },
+      { type: "h2", text: "Understand That the Child May Be Experiencing Many Emotions" },
+      {
+        type: "p",
+        text: "A child entering foster care may feel frightened, confused, angry, sad, or even relieved. Sometimes several emotions appear together. Younger children may not have the words to explain what they are feeling, while older children may express their distress through silence, irritation, or resistance.",
+      },
+      {
+        type: "p",
+        text: "For example, a child might refuse to eat dinner or insist on keeping their shoes on. Rather than viewing these actions as misbehavior, consider what the child may be communicating. Keeping shoes on could help the child feel prepared to leave. Refusing food may be related to anxiety, unfamiliar tastes, or simply being overwhelmed.",
+      },
+      {
+        type: "p",
+        text: "Foster parents should avoid asking too many questions about the child’s past on the first evening. Allow the child to share information at their own pace. The immediate priority is helping them feel safe in the present.",
+      },
+      {
+        type: "p",
+        text: "It is also important to remember that children respond differently to change. One child may want to talk, while another may prefer to sit quietly. Neither response should be treated as the correct or incorrect way to adjust.",
+      },
+      { type: "h2", text: "Prepare a Comfortable and Welcoming Space" },
+      {
+        type: "p",
+        text: "Before the child arrives, prepare a clean, comfortable sleeping area that meets the agency’s safety requirements. The room does not need expensive furniture or elaborate decorations. A welcoming space with a comfortable bed, clean bedding, and a few age-appropriate items can be enough.",
+      },
+      {
+        type: "p",
+        text: "If possible, have basic necessities ready, such as pajamas, toiletries, towels, and a change of clothes. Ask the caseworker about the child’s immediate needs, including any allergies, medical requirements, or special equipment.",
+      },
+      {
+        type: "p",
+        text: "A small choice can also help the child feel more in control. You might ask, “Would you like the blue blanket or the green one?” or “Would you prefer the night-light on or off?”",
+      },
+      {
+        type: "p",
+        text: "Avoid making the room feel overly unfamiliar. If the child has a comfort item, blanket, or toy from home, ask whether they can keep it nearby, provided it is safe and permitted.",
+      },
+      {
+        type: "p",
+        text: "For younger children, make sure the sleeping arrangement is appropriate for their age and development. Follow safe-sleep guidance and the agency’s requirements. Do not assume that a child who appears older is comfortable sleeping alone or in a completely unfamiliar room.",
+      },
+      { type: "h2", text: "Practical First-Night Checklists for Foster Parents" },
+      {
+        type: "p",
+        text: "Preparing for a child’s first night in a foster home can feel overwhelming, particularly when the placement happens unexpectedly. Having a simple checklist can help foster parents focus on the child’s immediate needs instead of trying to arrange everything at once.",
+      },
+      {
+        type: "p",
+        text: "These checklists are general preparation tools. Always follow your foster care agency’s requirements, the child’s individual care plan, and any instructions provided by the caseworker.",
+      },
+      { type: "h3", text: "Before the Child Arrives" },
+      {
+        type: "p",
+        text: "A few basic preparations can make the home feel more welcoming and help the child settle in comfortably.",
+      },
+      { type: "h4", text: "First-night preparation checklist" },
+      {
+        type: "ul",
+        items: [
+          "Prepare a clean, comfortable, age-appropriate sleeping space.",
+          "Arrange clean bedding, pillows, and blankets as appropriate.",
+          "Keep a night-light available if the child prefers one.",
+          "Prepare basic toiletries, towels, and a change of clothes.",
+          "Have simple food and snacks available, considering allergies and dietary needs.",
+          "Make sure the bathroom and sleeping area are easy to locate.",
+          "Remove potential hazards and check that the home meets safety requirements.",
+          "Ask the caseworker about medication, allergies, and immediate medical needs.",
+          "Confirm emergency contact details and the agency’s after-hours procedure.",
+          "Find out whether the child has a comfort item or familiar bedtime routine.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The goal is not to create a perfect bedroom. It is to make sure the child has what they need to feel comfortable, cared for, and safe.",
+      },
+      { type: "h3", text: "When the Child First Enters the Home" },
+      {
+        type: "p",
+        text: "The first few minutes can influence how comfortable a child feels in an unfamiliar environment. Keep the welcome calm and avoid introducing too many people or activities at once.",
+      },
+      { type: "h4", text: "Arrival checklist" },
+      {
+        type: "ul",
+        items: [
+          "Welcome the child in a calm, friendly manner.",
+          "Introduce household members gradually.",
+          "Show the child where the bathroom, bedroom, and main living areas are.",
+          "Explain who will be available if they need help.",
+          "Offer a drink, snack, or simple meal.",
+          "Give the child time to look around without pressure.",
+          "Explain important safety rules in simple language.",
+          "Let the child ask questions at their own pace.",
+          "Respect the child’s personal space and boundaries.",
+          "Avoid asking detailed questions about their family or past experiences.",
+        ],
+      },
+      {
+        type: "p",
+        text: "A child may not respond with excitement or gratitude, and that is perfectly understandable. A quiet welcome can be just as meaningful as an enthusiastic one.",
+      },
+      { type: "h2", text: "Keep the First Evening Simple" },
+      {
+        type: "p",
+        text: "Foster parents often want to make the child feel welcome by planning a special dinner, activities, or a family introduction. Although these gestures come from a good place, a child who has experienced a stressful transition may not have the energy for a busy evening.",
+      },
+      {
+        type: "p",
+        text: "Keep the first night uncomplicated. Offer a simple meal or snack, show the child where the bathroom is, explain the sleeping arrangements, and let them know where you will be.",
+      },
+      {
+        type: "p",
+        text: "Use short, clear explanations. For instance:",
+      },
+      {
+        type: "quote",
+        text: "“You can sleep here tonight. I will be in the next room. If you need anything, you can call me.”",
+      },
+      {
+        type: "p",
+        text: "Do not expect the child to participate in family activities or interact with everyone immediately. Give them time to observe the home and become familiar with the people around them.",
+      },
+      {
+        type: "p",
+        text: "Avoid introducing too many rules at once. Explain only the most important household expectations, especially those related to safety. Other routines can be introduced gradually over the following days.",
+      },
+      { type: "h2", text: "Establish a Gentle Bedtime Routine" },
+      {
+        type: "p",
+        text: "Bedtime can be particularly difficult during the first night in a foster home. The child may be accustomed to sleeping beside a parent, sharing a room with siblings, or following a completely different routine.",
+      },
+      {
+        type: "p",
+        text: "Try to learn about the child’s usual bedtime habits from the caseworker or available caregivers. Ask about sleep preferences, night-time fears, and any routines that may help the child settle.",
+      },
+      {
+        type: "p",
+        text: "A gentle bedtime routine might include:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Changing into comfortable pajamas",
+          "Having a small snack or glass of water",
+          "Reading a short story, if the child enjoys it",
+          "Leaving a night-light on, if appropriate",
+          "Explaining where the foster parent will be during the night",
+        ],
+      },
+      {
+        type: "p",
+        text: "Do not insist that the child fall asleep immediately. Some children may need reassurance several times, while others may prefer quiet and privacy.",
+      },
+      {
+        type: "p",
+        text: "If the child wakes during the night, respond calmly. A reassuring presence and a few simple words can be more helpful than lengthy explanations.",
+      },
+      {
+        type: "p",
+        text: "If sleep difficulties continue, discuss them with the caseworker. Persistent nightmares, severe distress, or changes in sleep may require additional support or professional guidance.",
+      },
+      { type: "h2", text: "If the Child Wakes Up During the Night" },
+      {
+        type: "p",
+        text: "Some children may wake several times, experience nightmares, or feel uncertain about their surroundings. Foster parents can prepare by knowing how to respond calmly.",
+      },
+      { type: "h4", text: "Night-time reassurance checklist" },
+      {
+        type: "ul",
+        items: [
+          "Respond calmly when the child calls for help.",
+          "Reassure them that they are safe in the present environment.",
+          "Listen without dismissing their feelings.",
+          "Offer water or another appropriate comfort.",
+          "Avoid scolding the child for waking up or crying.",
+          "Follow the child’s care plan and supervision requirements.",
+          "Contact the caseworker if concerns arise.",
+          "Seek emergency assistance if there is an immediate medical or safety emergency.",
+        ],
+      },
+      {
+        type: "p",
+        text: "A child may need repeated reassurance before feeling comfortable enough to return to sleep. Try not to interpret this as attention-seeking or deliberate behavior. They may simply be trying to understand an unfamiliar situation.",
+      },
+      { type: "h2", text: "Respect the Child’s Family Connections" },
+      {
+        type: "p",
+        text: "A child entering foster care may miss their parents, siblings, relatives, or familiar caregivers deeply. They may ask when they will see their family again or whether their parents know where they are.",
+      },
+      {
+        type: "p",
+        text: "Foster parents should respond honestly and sensitively. Avoid making promises about reunification, visitation schedules, or future arrangements unless these have been confirmed by the caseworker.",
+      },
+      {
+        type: "p",
+        text: "You might say, “I know you miss your family. Your caseworker is helping with the plans, and we will follow those plans.”",
+      },
+      {
+        type: "p",
+        text: "Where permitted, maintaining connections with family members can help children preserve their sense of identity and belonging. The child’s case plan and agency guidance should determine how communication and contact take place.",
+      },
+      {
+        type: "p",
+        text: "It is also important to speak respectfully about the child’s parents. Foster care is not about replacing a child’s family; it is about providing care and safety while the child and family receive support.",
+      },
+      {
+        type: "p",
+        text: "If the child expresses anger toward their parents or asks difficult questions, listen without judgment. You do not need to have every answer. Acknowledge the feeling and seek guidance from the caseworker when necessary.",
+      },
+      { type: "h2", text: "Communicate With the Caseworker" },
+      {
+        type: "p",
+        text: "Foster parents should not feel they need to manage every situation independently. The caseworker is an important source of information and support, especially during the first night.",
+      },
+      {
+        type: "p",
+        text: "Before or shortly after placement, clarify essential details such as:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Medical needs and medication instructions",
+          "Allergies and dietary restrictions",
+          "Sleep habits and comfort items",
+          "Approved family contact arrangements",
+          "Emergency contact procedures",
+          "Any known safety concerns",
+        ],
+      },
+      {
+        type: "p",
+        text: "If the child becomes extremely distressed, has a medical concern, or displays behavior that raises immediate safety concerns, contact the appropriate agency or emergency support according to the instructions provided.",
+      },
+      {
+        type: "p",
+        text: "Keep brief notes about important observations, such as difficulty sleeping, eating concerns, or questions the child repeatedly asks. These details can help the caseworker understand how the child is adjusting.",
+      },
+      {
+        type: "p",
+        text: "Communication should continue after the first night. Share what seems to comfort the child, what has been difficult, and whether any additional supplies or support are needed.",
+      },
+      { type: "h2", text: "Avoid Common First-Night Mistakes" },
+      {
+        type: "p",
+        text: "Even experienced foster parents can feel uncertain when welcoming a new child. A few thoughtful reminders can make the transition easier.",
+      },
+      {
+        type: "p",
+        text: "Avoid overwhelming the child with questions, introducing too many people at once, or expecting immediate affection. Do not pressure the child to call you “Mom” or “Dad.” Allow relationships to develop naturally.",
+      },
+      {
+        type: "p",
+        text: "Also, protect the child’s privacy. Do not share placement details, photographs, or personal information on social media unless the agency has explicitly authorized it. Children in foster care deserve dignity and confidentiality.",
+      },
+      {
+        type: "p",
+        text: "Another common mistake is interpreting a child’s behavior personally. A child who refuses a hug, ignores a question, or asks to be left alone may be trying to manage unfamiliar feelings. Respect appropriate boundaries and offer reassurance without forcing closeness.",
+      },
+      {
+        type: "p",
+        text: "Do not interpret a difficult first night as a failure. Adjustment takes time, and the child’s behavior may reflect stress rather than a lack of trust.",
+      },
+      { type: "h2", text: "The Morning After the First Night" },
+      {
+        type: "p",
+        text: "The first morning is another opportunity to build trust. Keep expectations realistic and give the child time to adjust to the new surroundings.",
+      },
+      { type: "h4", text: "Morning-after checklist" },
+      {
+        type: "ul",
+        items: [
+          "Welcome the child gently when they wake up.",
+          "Offer breakfast and appropriate food choices.",
+          "Ask how they slept without pressuring them to answer.",
+          "Explain the day’s basic plans.",
+          "Allow time for rest or quiet activities.",
+          "Check whether they need clothing or other essentials.",
+          "Share relevant observations with the caseworker.",
+          "Record any concerns about sleep, appetite, or emotional distress.",
+          "Continue following the child’s care plan and agency guidance.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The morning does not need to begin with a long conversation about the placement. Small, consistent actions can help the child understand that their needs will be noticed and responded to.",
+      },
+      { type: "h2", text: "A Calm First Night Can Begin a Meaningful Journey" },
+      {
+        type: "p",
+        text: "A child’s first night in a foster home may not go exactly as planned. There may be tears, unanswered questions, restless sleep, or moments when the child simply wants to be left alone.",
+      },
+      {
+        type: "p",
+        text: "Foster parents do not need to solve every concern in one evening. They need to create an environment where the child knows what to expect, feels respected, and understands that help is available.",
+      },
+      {
+        type: "p",
+        text: "With patience, predictable routines, and ongoing support from the foster care team, the first night can become the beginning of a more secure transition.",
+      },
+      {
+        type: "p",
+        text: "At Open Arms Foster Care, understanding a child’s needs and providing supportive care are essential parts of the foster care journey. If you are considering becoming a foster parent, learning about the process and the support available can help you prepare to make a meaningful difference in a child’s life.",
+      },
+      {
+        type: "p",
+        text: "Every child deserves a safe place to rest, a caring adult to turn to, and the time they need to feel at home.",
+      },
+    ],
+    faqTitle: "Short Answer Questions About a Foster Child’s First Night",
+    faqs: [
+      {
+        question: "Should foster parents expect a child to sleep well on the first night?",
+        answer: "No. A child may have trouble sleeping because of anxiety, unfamiliar surroundings, or changes in routine. Offer reassurance and follow the child’s usual sleep needs where possible.",
+      },
+      {
+        question: "What should foster parents say if a child asks for their parents?",
+        answer: "Acknowledge the child’s feelings and answer honestly. Avoid making promises about when they will return home. Refer to the caseworker for confirmed information.",
+      },
+      {
+        question: "Should foster parents try to make the first night special?",
+        answer: "A warm welcome is helpful, but a busy or elaborate evening may feel overwhelming. Keep the first night calm, predictable, and simple.",
+      },
+      {
+        question: "What if the child refuses to talk?",
+        answer: "Do not force conversation. Let the child know you are available and give them time to feel comfortable.",
+      },
+      {
+        question: "How can foster parents help a child feel safe?",
+        answer: "Provide clear explanations, consistent supervision, a comfortable sleeping space, and calm reassurance. Follow the child’s care plan and agency guidance.",
+      },
+      {
+        question: "What should foster parents do if the child becomes upset during the night?",
+        answer: "Stay calm, listen, and offer reassurance. If the distress is severe or raises safety concerns, contact the caseworker or appropriate emergency support as instructed.",
+      },
+    ],
+  },
+  {
+    slug: "how-does-oklahoma-child-welfare-decide-placement",
+    title: "How Does Oklahoma Child Welfare Decide Placement?",
+    metaTitle: "How Does Oklahoma Child Welfare Decide Placement? - Open Arms Foster Care",
+    metaDescription:
+      "When a child is removed from their home in Oklahoma, the placement decision that follows can shape the entire trajectory of that child’s life. For prospective foster parents, caseworkers, and families involved in the system, understanding how Child Welfare Services in Oklahoma makes these decisions is essential.",
+    datePublished: "2026-11-23",
+    dateModified: "2026-11-23",
+    excerpt:
+      "When a child is removed from their home in Oklahoma, the placement decision that follows can shape the entire trajectory of that child’s life. For…..",
+    image: "/child-welfare-services-in-oklahoma-e390a1.jpg",
+    tags: [],
+    body: [
+      {
+        type: "p",
+        text: "When a child is removed from their home in Oklahoma, the placement decision that follows can shape the entire trajectory of that child’s life. For prospective foster parents, caseworkers, and families involved in the system, understanding how Child Welfare Services in Oklahoma makes these decisions is essential. The Oklahoma Department of Human Services (OKDHS) follows a structured process rooted in federal and state law, but the reality on the ground is more nuanced than any policy manual suggests. Every child’s situation is different, and the goal is always to find the safest, most stable environment as quickly as possible. Whether you’re considering becoming a therapeutic foster parent or you’re a professional who works alongside the child welfare system, knowing how placement works helps you advocate for children more effectively.",
+      },
+      {
+        type: "cta",
+        eyebrow: "Open Arms Foster Care",
+        title: "Helping Children and Foster Families Thrive",
+        text: "Open Arms plants seeds of hope, waters them with truth and love, and trusts God to grow them in His time. Our team walks alongside every foster family every step of the way.",
+        label: "Start Your Journey",
+        href: "/contact-us",
+      },
+      { type: "h2", text: "What Triggers a Placement Decision in Oklahoma?" },
+      {
+        type: "p",
+        text: "A placement decision begins the moment OKDHS determines that a child cannot safely remain in their current home. This determination typically follows a child safety assessment, which is initiated after a report is made to the OKDHS hotline by a mandated reporter, family member, neighbor, or concerned community member.",
+      },
+      {
+        type: "p",
+        text: "Child protective services Oklahoma investigators evaluate the immediate risk to the child. If they find evidence of abuse, neglect, or an unsafe living environment, and if in-home family support services cannot adequately reduce the risk, the department may seek an emergency child placement through juvenile dependency court.",
+      },
+      {
+        type: "p",
+        text: "A judge must approve the removal in most cases, unless the child is in immediate danger. Once removal is authorized, the clock starts on finding the right placement.",
+      },
+      { type: "img", src: "/pexels-photo-18003374.avif", alt: "Child Welfare Services in Oklahoma" },
+      { type: "h2", text: "How Child Welfare Services in Oklahoma Prioritize Placement Options" },
+      {
+        type: "p",
+        text: "OKDHS follows a clear hierarchy when determining where a child will live after removal. Federal law, specifically the Adoption and Safe Families Act, along with Oklahoma statutes, guides this priority order. The department’s primary obligation is to place the child in the least restrictive, most family-like setting that meets their needs.",
+      },
+      { type: "h3", text: "Kinship Care with Relatives or Close Family Friends" },
+      {
+        type: "p",
+        text: "The first option OKDHS explores is kinship care. This means placing the child with a grandparent, aunt, uncle, older sibling, or another person who has a meaningful relationship with the child. Kinship care programs are prioritized because they help maintain the child’s existing connections and reduce trauma.",
+      },
+      {
+        type: "p",
+        text: "Relatives must still pass background checks and home safety evaluations, but the approval process is often expedited compared to traditional foster care licensing.",
+      },
+      {
+        type: "p",
+        text: "When kinship placement is not available or not appropriate, OKDHS looks for a licensed foster home. The department considers factors like the child’s age, school district, sibling group size, and any special needs. For children with complex emotional, behavioral, or developmental challenges, traditional foster care settings may not provide the level of support required.",
+      },
+      { type: "h3", text: "Therapeutic Foster Care" },
+      {
+        type: "p",
+        text: "Children who have experienced severe trauma, have significant mental health diagnoses, or display behavioral challenges that exceed what a traditional foster home can manage are often referred to therapeutic foster care. These placements provide specially trained foster parents, structured routines, and access to clinical support.",
+      },
+      {
+        type: "p",
+        text: "This is where agencies like Open Arms Initiative play a critical role. Therapeutic foster parents receive trauma-informed training that equips them to care for high-needs children and adolescents, particularly teens who have cycled through multiple placements without finding stability.",
+      },
+      { type: "h3", text: "Residential or Group Care Facilities" },
+      {
+        type: "p",
+        text: "Group care is typically a last resort under current Oklahoma policy. The state has been actively working to reduce its reliance on congregate care settings in favor of family-based placements. However, some youth with acute safety concerns or intensive treatment needs may still be placed in residential programs temporarily.",
+      },
+      { type: "h2", text: "What Factors Does a Child Welfare Caseworker in Oklahoma Consider?" },
+      {
+        type: "p",
+        text: "The placement decision is not made in a vacuum. A child welfare caseworker in Oklahoma evaluates multiple factors to determine the best fit for each child.",
+      },
+      { type: "h3", text: "Safety and Immediate Needs" },
+      {
+        type: "p",
+        text: "The caseworker’s first concern is physical safety. Can the placement protect the child from further harm? Does the home have the capacity to meet the child’s basic needs, including food, shelter, medical care, and supervision?",
+      },
+      { type: "h3", text: "Emotional and Developmental Needs" },
+      {
+        type: "p",
+        text: "Beyond physical safety, caseworkers assess the child’s emotional state, trauma history, developmental level, and mental health needs. A child who has experienced chronic neglect will have very different placement needs than a child removed due to a single crisis event.",
+      },
+      { type: "h3", text: "Maintaining Sibling and Community Connections" },
+      {
+        type: "p",
+        text: "Oklahoma law requires the department to make reasonable efforts to keep siblings together. Caseworkers also try to minimize disruptions to the child’s school enrollment, community ties, and cultural identity. For Native American children, tribal child welfare services Oklahoma and the Indian Child Welfare Act (ICWA) add specific requirements about placement preferences with tribal families.",
+      },
+      { type: "h3", text: "Permanency Planning Goals" },
+      {
+        type: "p",
+        text: "Even at the initial placement stage, the caseworker is thinking about permanency planning. Is family reunification the goal? Could this placement lead to adoption if reunification is not possible? The long-term plan influences where the child is placed from day one.",
+      },
+      { type: "h2", text: "The Role of Permanency Planning in Child Welfare Services in Oklahoma" },
+      {
+        type: "p",
+        text: "Permanency planning Oklahoma is not a separate step that happens later. It begins immediately and runs parallel to placement. OKDHS is required to establish a permanency goal within the first 30 to 60 days of a case.",
+      },
+      {
+        type: "p",
+        text: "The most common permanency goals include family reunification through family reunification programs and family preservation services, adoption through adoption services Oklahoma when reunification is not viable, permanent guardianship, often through kinship care, and planned independent living for youth aging out of foster care.",
+      },
+      {
+        type: "p",
+        text: "For older teens, particularly those aging out of foster care, the system tries to build independent living skills while still maintaining a stable placement. Youth aging out of foster care face unique challenges, and therapeutic foster care environments can provide the structured support they need during this transition.",
+      },
+      {
+        type: "p",
+        text: "The permanency goal directly affects placement choices. A child with a reunification plan might be placed closer to their biological family to facilitate visitation. A child with an adoption goal might be placed with a family that is open to adopting.",
+      },
+      { type: "h2", text: "Why Therapeutic Foster Care Matters for High-Needs Children" },
+      {
+        type: "p",
+        text: "Many children in Oklahoma’s child welfare system carry diagnoses and trauma histories that make traditional placements difficult to sustain. Repeated placement disruptions, sometimes called “placement instability,” are one of the most damaging outcomes in foster care. Each move compounds the child’s sense of rejection and loss.",
+      },
+      {
+        type: "p",
+        text: "Therapeutic foster care fills a gap that the broader system struggles to address. Foster parents in these programs receive specialized mandated reporter training, trauma-informed care education, and ongoing clinical support. They are not just providing a bed. They are providing a healing environment.",
+      },
+      {
+        type: "p",
+        text: "Open Arms Initiative focuses on exactly this population: children and adolescents with complex needs who have not been successful in traditional foster care settings. By training and supporting therapeutic foster parents, the agency helps reduce placement disruptions and gives children a real chance at stability.",
+      },
+      {
+        type: "p",
+        text: "If you are a school counselor, caseworker, or family considering foster care, understanding the difference between traditional and therapeutic foster care can help you make better referrals and better decisions for the children you serve.",
+      },
+      { type: "h2", text: "How Emergency Placements Work in Oklahoma" },
+      {
+        type: "p",
+        text: "Emergency child placement situations require rapid decision-making. When a child is removed after hours, on a weekend, or during a crisis, the caseworker may not have the luxury of evaluating multiple options. In these moments, OKDHS relies on its network of emergency foster homes, kinship contacts, and licensed agencies.",
+      },
+      {
+        type: "p",
+        text: "Emergency placements are intended to be temporary. Within a few days, the department reassesses the situation and may move the child to a more permanent or appropriate setting. During this window, caseworkers gather more information about the child’s history, needs, and available family resources.",
+      },
+      {
+        type: "p",
+        text: "This is another area where having a strong network of trained therapeutic foster parents makes a significant difference. Children in crisis need homes that are prepared for the intensity of those first few days.",
+      },
+      {
+        type: "quote",
+        text: "This is another area where having a strong network of trained therapeutic foster parents makes a significant difference.",
+      },
+      {
+        type: "p",
+        text: "Oklahoma’s child welfare placement process is designed to prioritize safety, stability, and the unique needs of each child. From the initial child safety assessment through permanency planning, every decision is shaped by the goal of finding the most appropriate environment for a child to heal and grow.",
+      },
+      {
+        type: "p",
+        text: "For children with complex trauma and behavioral health needs, therapeutic foster care offers something that traditional placements often cannot: a trained, supported family environment equipped to handle the hard days alongside the good ones.",
+      },
+      {
+        type: "p",
+        text: "Open Arms Initiative works alongside OKDHS and community partners to ensure that high-needs children and teens have access to this level of care. If you are interested in becoming a therapeutic foster parent, or if you are a professional looking for the right placement resource for a child in your care, reaching out is the first step toward making a lasting difference.",
+      },
+    ],
+    faqTitle: "Frequently Asked Questions",
+    faqs: [
+      {
+        question: "How does Oklahoma decide where to place a child in foster care?",
+        answer: "OKDHS prioritizes kinship care first, then licensed foster homes, therapeutic foster care, or residential care based on the child’s safety, emotional needs, and permanency goals.",
+      },
+      {
+        question: "What is the difference between regular foster care and therapeutic foster care in Oklahoma?",
+        answer: "Therapeutic foster care provides specially trained parents and clinical support for children with complex trauma, behavioral, or developmental needs that traditional foster homes are not equipped to handle.",
+      },
+      {
+        question: "Who can report child abuse or neglect in Oklahoma?",
+        answer: "Anyone can report suspected child abuse or neglect to the OKDHS hotline, though mandated reporters such as teachers, counselors, and healthcare workers are legally required to do so.",
+      },
+    ],
+  },
+  {
+    slug: "what-does-a-foster-child-need-most-when-entering-a-new-home",
+    title: "What Does a Foster Child Need Most When Entering a New Home?",
+    metaTitle: "What Does a Foster Child Need Most When Entering a New Home? - Open Arms Foster Care",
+    metaDescription:
+      "Bringing a foster child into your home is one of the most meaningful things you can do. It is also one of the most complex. Every child who enters foster care carries a unique history, and understanding what a foster child needs from day one can shape their entire trajectory toward healing and stability.",
+    datePublished: "2026-10-22",
+    dateModified: "2026-10-22",
+    excerpt:
+      "Bringing a foster child into your home is one of the most meaningful things you can do. It is also one of the most complex…...",
+    image: "/what-a-foster-child-needs-93bf73.jpg",
+    tags: [],
+    body: [
+      {
+        type: "p",
+        text: "Bringing a foster child into your home is one of the most meaningful things you can do. It is also one of the most complex. Every child who enters foster care carries a unique history, and understanding what a foster child needs from day one can shape their entire trajectory toward healing and stability. For many of these children, especially those with trauma histories or complex behavioral and emotional needs, a standard approach simply is not enough. That is exactly why Open Arms Foster Care focuses on therapeutic foster care, equipping families with the specialized training and clinical support required to meet each child where they are. Whether you are a prospective foster parent preparing for your first placement or a caseworker looking to connect a child with the right environment, knowing the essentials can make all the difference.",
+      },
+      {
+        type: "cta",
+        eyebrow: "Open Arms Foster Care",
+        title: "Helping Children and Foster Families Thrive",
+        text: "Open Arms plants seeds of hope, waters them with truth and love, and trusts God to grow them in His time. Our team walks alongside every foster family every step of the way.",
+        label: "Start Your Journey",
+        href: "/contact-us",
+      },
+      { type: "h2", text: "Understanding What a Foster Child Needs Beyond the Basics" },
+      {
+        type: "p",
+        text: "Most people think of physical essentials first, and those absolutely matter. A child needs a clean bed, clothing that fits, nutritious food, and personal hygiene items. But foster child essentials go far deeper than a checklist of supplies.",
+      },
+      {
+        type: "p",
+        text: "Children entering foster care have often experienced neglect, abuse, or chronic instability. Their needs are layered. A warm meal addresses hunger, but it does not address the fear of being moved again tomorrow. A new backpack helps with school, but it does not ease the anxiety of walking into a classroom full of strangers for the fifth time in two years.",
+      },
+      {
+        type: "p",
+        text: "Open Arms Foster Care trains therapeutic foster parents to see the whole picture, not just the immediate, visible needs but the emotional and psychological ones underneath.",
+      },
+      { type: "img", src: "/pexels-photo-4878625.avif", alt: "what a foster child needs" },
+      { type: "h2", text: "Physical Safety and a Predictable Environment" },
+      {
+        type: "p",
+        text: "A foster child’s most fundamental need is safety. This means more than a locked front door. It means an environment where the child feels physically and emotionally protected from harm.",
+      },
+      {
+        type: "p",
+        text: "Predictability plays a huge role here. Many foster children come from chaotic backgrounds where routines did not exist or where daily life was unpredictable and frightening. Creating a safe home for a foster child involves building consistent routines around meals, bedtime, school, and downtime.",
+      },
+      {
+        type: "p",
+        text: "Simple, reliable structure communicates something powerful to a child: you can count on what happens next. Open Arms Foster Care emphasizes this kind of trauma-informed structure because it directly supports nervous system regulation, especially for children who have lived in survival mode.",
+      },
+      { type: "h2", text: "Emotional Security and the Need to Belong" },
+      {
+        type: "p",
+        text: "Beyond physical safety, foster children need emotional security. They need to know they will not be punished for expressing feelings, that their grief is valid, and that the adults around them can handle their hardest moments without pulling away.",
+      },
+      {
+        type: "p",
+        text: "A foster child’s sense of belonging does not develop overnight. It builds through thousands of small, consistent interactions. Making eye contact during a conversation. Including them in family decisions. Letting them choose what goes on the wall in their room.",
+      },
+      {
+        type: "p",
+        text: "For children with complex emotional and behavioral needs, this process often requires clinical guidance. Open Arms Foster Care pairs therapeutic foster families with ongoing support from trained professionals who understand the nuances of attachment and bonding in foster care settings.",
+      },
+      { type: "h2", text: "Helping a Foster Child Adjust During the First Days and Weeks" },
+      {
+        type: "p",
+        text: "The first few days in a new placement are often the hardest. A child may shut down, act out, or seem completely fine on the surface while struggling underneath. All of these responses are normal reactions to an abnormal situation.",
+      },
+      {
+        type: "p",
+        text: "Helping a foster child adjust means giving them space without making them feel isolated. It means being patient with behaviors that might seem confusing or difficult. And it means not taking things personally when a child tests boundaries, because testing boundaries is how many foster children figure out whether this home is actually safe.",
+      },
+      { type: "h3", text: "Keep Expectations Gentle and Flexible" },
+      {
+        type: "p",
+        text: "Resist the urge to introduce every house rule on the first day. Let the child settle in gradually. Focus on basic expectations like safety and kindness, and build from there as trust develops.",
+      },
+      { type: "h3", text: "Respect Their History Without Forcing Conversations" },
+      {
+        type: "p",
+        text: "Some children want to talk right away. Others need weeks or months before they open up. Let them lead. Avoid asking probing questions early on, and instead let your consistent presence do the work of building trust.",
+      },
+      { type: "h3", text: "Maintain Connections That Matter to Them" },
+      {
+        type: "p",
+        text: "If a child has existing relationships, whether with siblings, a previous caregiver, or a school friend, support those connections whenever possible. Continuity in even one relationship can be a lifeline during a transition.",
+      },
+      { type: "h2", text: "Mental Health Support and Trauma-Informed Care" },
+      {
+        type: "p",
+        text: "Foster child mental health support is not optional. It is essential. Many children in foster care meet criteria for PTSD, anxiety, depression, or attachment disorders. Without proper clinical support, these challenges do not simply resolve on their own.",
+      },
+      {
+        type: "p",
+        text: "This is where therapeutic foster care differs most significantly from traditional placements. Open Arms Foster Care provides a clinical framework around each placement, ensuring that foster parents are not navigating complex mental health needs alone. Foster parents receive specialized training in trauma-informed care techniques, and children have access to professional therapeutic services designed for their specific needs.",
+      },
+      {
+        type: "p",
+        text: "Trauma healing is not linear. There will be setbacks. But with the right support system, children can begin to build healthier patterns of relating to themselves and the world around them.",
+      },
+      { type: "h2", text: "Education, Healthcare, and Developmental Support" },
+      {
+        type: "p",
+        text: "Foster children frequently experience disruptions in schooling and healthcare. Gaps in education, missed medical appointments, and undiagnosed learning differences are common. Preparing for a foster child means being ready to advocate for their needs across multiple systems.",
+      },
+      {
+        type: "p",
+        text: "Foster parents play a critical role as advocates. This includes working with schools to ensure appropriate accommodations, keeping up with medical and dental appointments, and communicating with caseworkers about developmental concerns.",
+      },
+      {
+        type: "p",
+        text: "Open Arms Foster Care supports foster families in navigating these systems, helping ensure that each child receives consistent education support, proper healthcare, and the developmental resources they need to thrive.",
+      },
+      { type: "h2", text: "What Therapeutic Foster Parents Can Do Differently" },
+      {
+        type: "p",
+        text: "Traditional foster care provides a home. Therapeutic foster care provides a healing environment. The distinction matters, especially for teens and children with high-needs behavioral and emotional profiles who have not been able to stabilize in standard placements.",
+      },
+      {
+        type: "p",
+        text: "Therapeutic foster parents through Open Arms Foster Care receive advanced training in areas like de-escalation techniques, understanding the neurological impact of trauma, and creating individualized support plans for each child. This level of preparation directly addresses what a foster child needs most: adults who are equipped, supported, and committed to doing the hard work alongside them.",
+      },
+      {
+        type: "p",
+        text: "If you are considering becoming a therapeutic foster parent, know that the learning curve is real, but so is the impact. These children do not need perfect parents. They need present, prepared, and persistent ones.",
+      },
+      {
+        type: "quote",
+        text: "If you are considering becoming a therapeutic foster parent, know that the learning curve is real, but so is the impact.",
+      },
+      {
+        type: "p",
+        text: "Every foster child who walks through your door carries a story that started long before they arrived. What they need most is not a perfect home. They need a safe, stable, and emotionally responsive one. They need adults who understand that healing takes time and that behavior is communication.",
+      },
+      {
+        type: "p",
+        text: "Open Arms Foster Care exists to bridge the gap between what foster children require and what traditional placements can offer. Through therapeutic foster care, specialized training, and clinical support, Open Arms equips families to provide the kind of environment where real healing becomes possible.",
+      },
+      {
+        type: "p",
+        text: "If you are ready to make a difference for a child who needs it most, reach out to Open Arms Foster Care to learn more about becoming a therapeutic foster parent. The need is urgent, and your willingness to show up could change everything for a child waiting for stability, safety, and belonging.",
+      },
+    ],
+    faqTitle: "Frequently Asked Questions",
+    faqs: [
+      {
+        question: "What does a foster child need most when they first arrive?",
+        answer: "A foster child needs physical safety, emotional security, and a predictable routine to begin feeling stable in their new environment.",
+      },
+      {
+        question: "How can I help a foster child adjust to my home?",
+        answer: "Give them space, keep initial expectations gentle, maintain their existing connections, and let trust build gradually through consistent, patient interactions.",
+      },
+      {
+        question: "What is therapeutic foster care and how is it different?",
+        answer: "Therapeutic foster care provides a clinically supported, trauma-informed environment for children with complex emotional and behavioral needs who cannot thrive in traditional placements.",
+      },
+    ],
+  },
+  {
+    slug: "why-routine-and-stability-matter-for-children-in-foster-care",
+    title: "Why Routine and Stability Matter for Children in Foster Care",
+    metaTitle: "Why Routine and Stability Matter for Children in Foster Care - Open Arms Foster Care",
+    metaDescription:
+      "Children who enter foster care have already experienced some of life’s most disruptive events. Whether they’ve been separated from biological parents, moved between placements, or faced neglect and trauma, their sense of safety has been shaken.",
+    datePublished: "2026-10-13",
+    dateModified: "2026-10-13",
+    excerpt:
+      "Children who enter foster care have already experienced some of life’s most disruptive events. Whether they’ve been separated from biological parents, moved between placements, or…..",
+    image: "/who-pays-for-foster-child-expenses-d604fb (1).jpg",
+    tags: [],
+    body: [
+      {
+        type: "p",
+        text: "Children who enter foster care have already experienced some of life’s most disruptive events. Whether they’ve been separated from biological parents, moved between placements, or faced neglect and trauma, their sense of safety has been shaken. One of the most powerful tools foster parents have to help these children heal is something surprisingly simple: routine. A consistent routine for children in foster care does more than organize the day. It rebuilds a sense of predictability in a world that has felt chaotic. At Open Arms Initiative, we see firsthand how structured, trauma-informed daily rhythms help children regulate their emotions, build trust with caregivers, and begin to feel at home. If you’re a prospective foster parent, a caseworker, or a school counselor working with children in care, understanding how routine supports healing is essential. The research is clear, and the results speak for themselves.",
+      },
+      {
+        type: "cta",
+        eyebrow: "Open Arms Foster Care",
+        title: "Helping Children and Foster Families Thrive",
+        text: "Open Arms plants seeds of hope, waters them with truth and love, and trusts God to grow them in His time. Our team walks alongside every foster family every step of the way.",
+        label: "Start Your Journey",
+        href: "/contact-us",
+      },
+      { type: "h2", text: "How Routine Helps Foster Children Feel Safe" },
+      {
+        type: "p",
+        text: "When a child knows what to expect next, their nervous system can begin to relax. Many children in foster care have lived in environments where daily life was unpredictable or even dangerous. Meals were inconsistent. Bedtimes were nonexistent. The adults around them were unreliable.",
+      },
+      {
+        type: "p",
+        text: "A structured environment for foster kids reverses that pattern. When breakfast happens at the same time, homework follows the same steps, and bedtime includes a familiar ritual, the child’s brain starts to register safety. They don’t have to stay on high alert because the environment is proving itself trustworthy, day after day.",
+      },
+      {
+        type: "p",
+        text: "Open Arms Initiative trains therapeutic foster parents to understand this connection between predictability and emotional safety. It’s not about rigidity. It’s about giving children the gift of knowing what comes next.",
+      },
+      { type: "img", src: "/pexels-photo-9870769.avif", alt: "routine for children in foster care" },
+      { type: "h2", text: "The Connection Between Daily Structure and Emotional Regulation" },
+      {
+        type: "p",
+        text: "Children who have experienced trauma often struggle with emotional regulation. They may have intense reactions to small triggers, difficulty calming down, or trouble transitioning between activities. These aren’t signs of defiance. They’re signs of a nervous system that has been shaped by instability.",
+      },
+      {
+        type: "quote",
+        text: "They may have intense reactions to small triggers, difficulty calming down, or trouble transitioning between activities.",
+      },
+      {
+        type: "p",
+        text: "A foster child emotional regulation schedule provides external structure that the child’s internal system hasn’t yet developed. Consistent wake-up times, predictable mealtimes, built-in quiet moments, and calming bedtime routines foster children can count on all serve as scaffolding for emotional development.",
+      },
+      {
+        type: "p",
+        text: "Over time, children internalize these patterns. What starts as external support becomes an internal ability to self-regulate. Open Arms Initiative emphasizes trauma-informed routines in foster care because we know that structure isn’t a luxury for these children. It’s a therapeutic necessity.",
+      },
+      { type: "h2", text: "Building Trust Through Routines in Foster Care" },
+      {
+        type: "p",
+        text: "Trust doesn’t happen through grand gestures. For a child who has been let down by adults repeatedly, trust is built in small, repeated moments of follow-through.",
+      },
+      {
+        type: "p",
+        text: "When a foster parent says, “After dinner, we’ll read together,” and that actually happens night after night, the child begins to believe that this adult keeps their word. That consistency becomes the foundation of a real relationship.",
+      },
+      {
+        type: "p",
+        text: "Building trust through routines in foster care is one of the most effective foster child adjustment strategies available. It requires patience, because the child may test the routine or resist it at first. But the foster parent who stays consistent sends a powerful message: “I’m not going anywhere. You can count on me.”",
+      },
+      {
+        type: "p",
+        text: "At Open Arms Initiative, we support foster parents through this process with ongoing training, clinical support, and practical foster care parenting tips that make consistency achievable even on hard days.",
+      },
+      { type: "h2", text: "What a Foster Care Child Daily Schedule Can Look Like" },
+      {
+        type: "p",
+        text: "Every child is different, and routines should be adapted to fit the child’s age, needs, and therapeutic goals. That said, a general framework can help foster parents create stability from day one.",
+      },
+      { type: "h3", text: "Morning Routine" },
+      {
+        type: "p",
+        text: "A calm, predictable morning sets the tone for the entire day. This might include waking up at the same time, a simple breakfast routine, getting dressed in the same order, and a brief check-in about how the child is feeling. Avoiding rushed, chaotic mornings is especially important for children who are easily overwhelmed.",
+      },
+      { type: "h3", text: "After-School and Evening Routine" },
+      {
+        type: "p",
+        text: "The transition from school to home can be a vulnerable time. A snack, a few minutes of downtime, and then a structured activity like homework or a creative project helps the child decompress. Dinner at a consistent time, followed by a family activity or quiet time, reinforces the rhythm of the day.",
+      },
+      { type: "h3", text: "Bedtime Routine" },
+      {
+        type: "p",
+        text: "Bedtime is often the hardest part of the day for children in foster care. Darkness and quiet can bring anxiety, memories, or fear. A bedtime routine for foster children might include a bath, brushing teeth, reading a story together, and a brief goodnight ritual. Keeping this sequence the same each night helps the child feel secure enough to let their guard down and sleep.",
+      },
+      { type: "h2", text: "Managing Foster Child Behavior with Routine" },
+      {
+        type: "p",
+        text: "Many behavioral challenges in foster care stem from fear, confusion, or a need for control. When a child doesn’t know what’s happening next, they may act out as a way to create their own sense of order or to test whether the adults around them will stay.",
+      },
+      {
+        type: "p",
+        text: "Managing foster child behavior with routine doesn’t mean ignoring difficult behaviors. It means reducing the conditions that trigger them. Clear behavioral expectations in a foster home, paired with a consistent daily structure, give children fewer reasons to feel anxious or defensive.",
+      },
+      {
+        type: "p",
+        text: "When a child does struggle, having a routine to return to provides a reset point. Instead of escalation, the foster parent can gently guide the child back to the next familiar step in their day. Open Arms Initiative equips foster families with behavioral support strategies rooted in this approach, recognizing that structure and compassion work together.",
+      },
+      { type: "h2", text: "Foster Care Transition Routines and Helping Foster Children Adjust" },
+      {
+        type: "p",
+        text: "The first days and weeks of a new placement are critical. A child entering a new home is flooded with uncertainty. New smells, new rules, new faces. Everything feels unfamiliar.",
+      },
+      {
+        type: "p",
+        text: "Foster care placement routines ease this transition. Even before a child arrives, Open Arms Initiative encourages foster parents to have a basic schedule ready. Knowing when meals happen, where belongings go, and what the evening looks like gives the child anchors to hold onto.",
+      },
+      {
+        type: "p",
+        text: "Helping foster children adjust also means being flexible within the routine. If a child is used to eating dinner later or has a comfort item they need at bedtime, incorporating those preferences shows respect for the child’s history. The goal isn’t to impose a rigid system. It’s to create stability for foster kids while honoring who they are.",
+      },
+      { type: "h2", text: "Why Open Arms Initiative Prioritizes Routine in Therapeutic Foster Care" },
+      {
+        type: "p",
+        text: "Open Arms Initiative specializes in therapeutic foster care for children and adolescents with complex emotional, behavioral, and developmental needs. These are young people who often cannot thrive in traditional foster care settings because their histories require more specialized support.",
+      },
+      {
+        type: "p",
+        text: "For these children, routine isn’t just helpful. It’s part of the treatment plan. Trauma-informed routines in foster care are woven into every placement, supported by clinical staff, and adjusted as the child grows and heals.",
+      },
+      {
+        type: "p",
+        text: "Our therapeutic foster parents receive training on establishing routines for foster children, understanding the neuroscience behind consistency, and creating foster care family rituals and routines that feel warm rather than clinical. The result is a home environment where children can begin to trust, regulate, and eventually thrive.",
+      },
+      {
+        type: "p",
+        text: "If you’re considering becoming a therapeutic foster parent, Open Arms Initiative provides the training, resources, and ongoing support to help you create the kind of structured, loving environment that changes lives.",
+      },
+      {
+        type: "p",
+        text: "The importance of routine for foster children cannot be overstated. For kids who have experienced instability, trauma, and loss, a predictable daily structure provides the foundation they need to feel safe, regulate their emotions, and build trusting relationships with caregivers.",
+      },
+      {
+        type: "p",
+        text: "Routine isn’t about controlling a child’s day. It’s about giving them something they may never have had before: the comfort of knowing what comes next.",
+      },
+      {
+        type: "p",
+        text: "Open Arms Initiative is committed to helping therapeutic foster parents build these life-changing environments. Through specialized training, clinical support, and a deep understanding of trauma-informed care, we equip families to provide the consistency and stability that every child deserves. If you’re ready to make a difference, reach out to Open Arms Initiative and learn how you can become part of a child’s healing journey.",
+      },
+    ],
+    faqTitle: "Frequently Asked Questions",
+    faqs: [
+      {
+        question: "Why is routine important for children in foster care?",
+        answer: "Routine gives foster children a sense of predictability and safety, which helps them regulate emotions and build trust with caregivers.",
+      },
+      {
+        question: "How do you establish a daily routine for a foster child?",
+        answer: "Start with consistent times for meals, homework, and bedtime, then adjust based on the child’s age, needs, and personal preferences.",
+      },
+      {
+        question: "How does routine help with behavioral issues in foster care?",
+        answer: "Consistent structure reduces anxiety and uncertainty, which are common triggers for behavioral challenges in foster children.",
+      },
+    ],
+  },
+  {
     slug: "how-foster-parents-can-help-a-child-feel-safe-during-their-first-week",
     title: "How Foster Parents Can Help a Child Feel Safe During Their First Week",
     metaTitle: "How Foster Parents Can Help a Child Feel Safe During Their First Week - Open Arms Foster Care",
