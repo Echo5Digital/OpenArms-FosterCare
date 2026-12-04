@@ -20,26 +20,10 @@ export function PlantWaterGrow() {
             Growth Starts Here
           </span>
 
-          <h2 className="mt-7 font-display text-6xl font-medium leading-[1.02] tracking-tight text-cream sm:text-7xl lg:text-[5.25rem]">
-            Plant. Water.
-            <br />
-            <span className="relative inline-block text-leaf">
-              Grow.
-              <svg
-                aria-hidden
-                viewBox="0 0 200 12"
-                preserveAspectRatio="none"
-                className="absolute -bottom-1 left-0 h-3 w-full text-leaf/70"
-                fill="none"
-              >
-                <path d="M2 8c40-7 100-7 196-1" stroke="currentColor" strokeWidth="3" strokeLinecap="round" />
-              </svg>
-            </span>
-          </h2>
-
-          <p className="mt-9 max-w-md text-lg leading-[1.8] text-cream/75">
-            At Open Arms Initiative, we plant seeds of hope, water them with truth and love, and trust God to grow
-            them in His time.
+          <p className="mt-7 max-w-md text-lg leading-[1.8] text-cream/75">
+            At Open Arms Fostercare, we believe every child deserves a safe and loving home. Watch this video to
+            understand what foster care is, how the process works, and how you can make a difference in a child's
+            life.
           </p>
         </Reveal>
 
