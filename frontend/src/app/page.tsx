@@ -14,6 +14,8 @@ import { FaqSection } from "@/components/sections/faq-section";
 import { EmergencyFosterCare } from "@/components/sections/home/emergency-foster-care";
 import { TherapeuticFosterCare } from "@/components/sections/home/therapeutic-foster-care";
 import { HealingHopeSection } from "@/components/sections/healing-hope-section";
+import { FosterCareProgramsGrid } from "@/components/sections/home/foster-care-programs-grid";
+import { FosterCareComparison } from "@/components/sections/home/foster-care-comparison";
 import { OfficesSection } from "@/components/sections/offices-section";
 import { OutreachCta } from "@/components/sections/home/outreach-cta";
 
@@ -53,6 +55,8 @@ export default function HomePage() {
       <TrustedAgency />
       <Services />
       <HealingHopeSection form="contact" variant="card" />
+      <FosterCareProgramsGrid />
+      <FosterCareComparison />
       <ProcessSteps />
       <PlantWaterGrow />
       <TherapeuticFosterCare />
