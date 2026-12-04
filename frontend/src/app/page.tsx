@@ -4,7 +4,6 @@ import { pageSchema, serviceCatalogSchema } from "@/lib/schema";
 import { homeFaqs } from "@/lib/content/faqs";
 import { Hero } from "@/components/sections/home/hero";
 import { TrustedAgency } from "@/components/sections/home/trusted-agency";
-import { Services } from "@/components/sections/home/services";
 import { ProcessSteps } from "@/components/sections/home/process-steps";
 import { PlantWaterGrow } from "@/components/sections/home/plant-water-grow";
 import { FosterCarePrograms } from "@/components/sections/home/foster-care-programs";
@@ -53,10 +52,9 @@ export default function HomePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <Hero />
       <TrustedAgency />
-      <Services />
-      <HealingHopeSection form="contact" variant="card" />
       <FosterCareProgramsGrid />
       <FosterCareComparison />
+      <HealingHopeSection form="contact" variant="card" />
       <ProcessSteps />
       <PlantWaterGrow />
       <TherapeuticFosterCare />
