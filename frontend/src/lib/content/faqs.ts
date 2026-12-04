@@ -4,39 +4,42 @@ export const homeFaqs: Faq[] = [
   {
     question: "How do I become a foster parent in Oklahoma City?",
     answer:
-      "You start with an inquiry, then complete an orientation, application, trauma-informed training, and a home study with background checks. Once approved, we help you prepare for placement and support you afterward. You can begin online.",
+      "Becoming a foster parent starts with an initial inquiry and orientation. You will then complete an application, trauma-informed training, a home study, and required background checks. Once approved, Open Arms Foster Care helps you prepare for placement and provides ongoing support throughout your fostering journey.",
   },
   {
     question: "What does a foster care agency do?",
     answer:
-      "A foster care agency recruits, trains, and supports foster families, coordinates placements, provides case management, and works toward each child's permanency, whether that is reunification with their family or another stable outcome.",
+      "A foster care agency recruits, trains, and supports foster families while helping coordinate placements for children who need a safe home. Agencies also provide case management, guidance, and ongoing resources to foster parents while working toward each child's permanency, whether through reunification with their family or another stable outcome.",
   },
   {
-    question: "What is therapeutic foster care?",
+    question: "What happens after a child is placed in my home?",
     answer:
-      "Therapeutic foster care supports children with higher emotional, behavioral, or developmental needs. Foster parents receive additional training, and families have access to counseling and behavior support through our clinical team.",
+      "Placement is only the beginning of your fostering journey. Open Arms Foster Care continues to guide families through case management, ongoing training, and post-placement support. You can also access guidance from the team when you have questions or face challenges while caring for a child.",
   },
   {
     question: "What's the difference between therapeutic and emergency foster care?",
     answer:
-      "Therapeutic foster care is ongoing, specialized care for children with elevated needs. Emergency foster care is immediate, short-term placement when a child needs a safe home right away during a crisis.",
+      "Therapeutic foster care provides ongoing, specialized support for children with elevated needs. Emergency foster care involves immediate, short-term placement when a child urgently needs a safe home during a crisis. Both aim to provide children with a supportive environment based on their individual circumstances.",
   },
   {
     question: "What training and support do foster parents receive?",
     answer:
-      "Foster parents complete trauma-informed training covering child development, behavior support, and caring for children who have experienced trauma, plus ongoing training, dedicated case management, and post-placement support.",
+      "Foster parents receive trauma-informed training covering child development, behavior support, and caring for children who have experienced difficult circumstances. Open Arms Foster Care also provides ongoing training, dedicated case management, and post-placement support to help foster families navigate their responsibilities.",
   },
   {
     question: "Do I need prior parenting experience to become a foster parent?",
-    answer: "Prior parenting experience is not required. Our training is designed to prepare every foster parent.",
+    answer:
+      "No. Prior parenting experience is not required to begin the foster parent journey. Open Arms Foster Care provides training and guidance to help prepare individuals and families for their responsibilities. If you have questions about specific eligibility requirements, you can contact our team for assistance.",
   },
   {
     question: "Does Open Arms serve areas outside Oklahoma City?",
-    answer: "Yes. In addition to our Oklahoma City office, we serve families through offices in Tulsa and Lawton.",
+    answer:
+      "Yes. Open Arms Foster Care serves families through offices in Oklahoma City, Tulsa, and Lawton, Oklahoma. Families in these areas can connect with our team for foster parent information, training, guidance, and support.",
   },
   {
     question: "How do I get started or refer a child?",
-    answer: "To begin fostering, apply online or contact us. To refer a child who needs placement, use our referral form.",
+    answer:
+      "If you are interested in becoming a foster parent, you can begin by completing our online application or contacting the Open Arms Foster Care team. If you need to refer a child who requires foster care placement, you can submit the information through our referral form.",
   },
 ];
 

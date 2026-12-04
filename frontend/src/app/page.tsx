@@ -62,7 +62,7 @@ export default function HomePage() {
       <FaqSection
         faqs={homeFaqs}
         eyebrow="Ask a Question"
-        title="Answers to your questions about our programs"
+        title="Frequently Asked Questions"
         titleClassName="font-sans text-[2.1rem] font-bold leading-tight tracking-tight text-pine sm:text-[2.6rem]"
         aside={<FosterCarePrograms />}
       />
