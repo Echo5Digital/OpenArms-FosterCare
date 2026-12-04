@@ -22,7 +22,7 @@ export const posts: BlogPost[] = [
     body: [
       {
         type: "p",
-        text: "Managing challenging behaviors in foster children is one of the most demanding parts of therapeutic foster care. The outbursts, the withdrawal, the testing of boundaries. None of it is random. Every behavior is a form of communication, and learning to decode it is what separates reactive caregiving from truly transformative parenting. Children who enter the foster care system often carry deep emotional wounds. Many have experienced abuse, neglect, or repeated disruptions in their primary attachments. These experiences reshape the way a child’s brain responds to stress, trust, and authority. What looks like defiance on the surface is often fear, grief, or a desperate need for control in a world that has felt unpredictable. At Open Arms Foster Care, the focus is on preparing therapeutic foster parents to meet these behaviors with skill, not just good intentions. Patience and consistency are not abstract ideals. They are practical tools that, when applied through trauma-informed parenting strategies, create the safety children need to begin healing.",
+        text: "Managing challenging behaviors in foster children is one of the most demanding parts of [therapeutic foster care](/how-trauma-informed-counseling-strengthens-foster-families). The outbursts, the withdrawal, the testing of boundaries. None of it is random. Every behavior is a form of communication, and learning to decode it is what separates reactive caregiving from truly transformative parenting. Children who enter the foster care system often carry deep emotional wounds. Many have experienced abuse, neglect, or repeated disruptions in their primary attachments. These experiences reshape the way a child’s brain responds to stress, trust, and authority. What looks like defiance on the surface is often fear, grief, or a desperate need for control in a world that has felt unpredictable. At Open Arms Foster Care, the focus is on preparing therapeutic foster parents to meet these behaviors with skill, not just good intentions. Patience and consistency are not abstract ideals. They are practical tools that, when applied through [trauma-informed parenting strategies](/trauma-informed-parenting-practical-tips), create the safety children need to begin healing.",
       },
       {
         type: "cta",
@@ -35,7 +35,7 @@ export const posts: BlogPost[] = [
       { type: "h2", text: "Why Foster Children Display Challenging Behaviors" },
       {
         type: "p",
-        text: "Before you can respond effectively to behavioral challenges in foster care, you need to understand where they come from. A child who has never had a reliable caregiver doesn’t know what stability looks like. Their nervous system has been wired for survival, not cooperation.",
+        text: "Before you can respond effectively to [behavioral challenges in foster care](/what-challenges-do-foster-parents-face-and-how-do-they-handle-them), you need to understand where they come from. A child who has never had a reliable caregiver doesn’t know what stability looks like. Their nervous system has been wired for survival, not cooperation.",
       },
       {
         type: "quote",
@@ -43,7 +43,7 @@ export const posts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Childhood trauma and behavior are deeply connected. When a child has been hurt by the adults who were supposed to protect them, every new adult becomes a potential threat. This is not a conscious choice. It is a biological response rooted in how trauma reshapes the developing brain.",
+        text: "[Childhood trauma and behavior](/how-trauma-affects-a-childs-behavior-and-how-foster-parents-can-help) are deeply connected. When a child has been hurt by the adults who were supposed to protect them, every new adult becomes a potential threat. This is not a conscious choice. It is a biological response rooted in how trauma reshapes the developing brain.",
       },
       {
         type: "p",
@@ -56,7 +56,7 @@ export const posts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Reactive attachment disorder in foster children can present as indiscriminate friendliness with unfamiliar people or complete emotional shutdown with caregivers. Both patterns reflect the same core wound: the child learned early that relationships are unsafe. Building trust with traumatized children takes time, repetition, and an almost stubborn refusal to give up on the relationship.",
+        text: "Reactive attachment disorder in foster children can present as indiscriminate friendliness with unfamiliar people or complete emotional shutdown with caregivers. Both patterns reflect the same core wound: the child learned early that relationships are unsafe. [Building trust with traumatized children](/10-ways-to-build-connection-with-your-foster-kids) takes time, repetition, and an almost stubborn refusal to give up on the relationship.",
       },
       { type: "h3", text: "Trauma Responses Mistaken for Defiance" },
       {
@@ -67,6 +67,7 @@ export const posts: BlogPost[] = [
         type: "p",
         text: "Understanding foster child emotions through this lens changes everything. Instead of asking “Why won’t this child listen?” the question becomes “What is this child afraid of?” That shift in perspective is the foundation of every effective behavioral intervention strategy in foster care.",
       },
+      { type: "img", src: "/pexels-photo-8799288.avif", alt: "Trauma-informed parenting strategies for foster children" },
       { type: "h2", text: "Trauma-Informed Parenting Strategies That Actually Work" },
       {
         type: "p",
