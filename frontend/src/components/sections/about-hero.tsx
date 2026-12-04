@@ -3,9 +3,9 @@ import { HoverPrefetchLink as Link } from "@/components/ui/hover-prefetch-link";
 import { Reveal } from "@/components/ui/reveal";
 
 const checklist = [
-  "Comprehensive trauma-informed training.",
-  "Counseling services to support foster families.",
-  "Local offices in Oklahoma City, Tulsa, and Lawton for easy access.",
+  "Comprehensive training and guidance to prepare foster parents for their responsibilities.",
+  "Ongoing support and resources to help foster families navigate the challenges of fostering.",
+  "Dedicated guidance and ongoing assistance to help foster parents feel supported at every stage of their fostering journey.",
 ];
 
 export function AboutHero() {
@@ -113,8 +113,10 @@ export function AboutHero() {
         <div className="lg:col-start-1 lg:row-start-3">
           <Reveal delay={200}>
             <p className="max-w-xl text-[1.05rem] leading-relaxed lg:mt-6 text-white/80 sm:text-lg">
-              We focus on therapeutic foster care, supportive foster care, and intensive treatment family care to
-              ensure children receive the best emotional, behavioral, and social support.
+              At Open Arms Foster Care, we help children find safe, nurturing homes and support foster families
+              throughout their fostering journey. From initial training and preparation to placement and ongoing
+              guidance, our team is here to help families feel informed and supported. We also offer specialized
+              therapeutic foster care for children who need additional emotional and behavioral support.
             </p>
           </Reveal>
 
