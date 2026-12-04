@@ -69,7 +69,7 @@ export function TherapeuticFosterCare() {
           <div className="lg:col-start-2 lg:row-start-2">
             <span className="block h-[3px] w-24 rounded-full bg-gradient-to-r from-leaf-deep to-leaf" />
             <h2 className="mt-5 max-w-2xl font-sans text-[2.1rem] font-bold leading-[1.1] tracking-tight text-pine sm:text-[2.8rem] lg:text-[3.1rem]">
-              Therapeutic Foster Care in{" "}
+              Foster Care in{" "}
               <span className="bg-gradient-to-r from-leaf-deep to-leaf bg-clip-text text-transparent">
                 Oklahoma City
               </span>
@@ -120,19 +120,17 @@ export function TherapeuticFosterCare() {
           <div className="lg:col-start-2 lg:row-start-3">
             <div className="max-w-2xl space-y-4 text-[1.05rem] leading-relaxed text-ink/80 lg:mt-6">
               <p>
-                <strong className="font-bold text-pine">Therapeutic foster care</strong> is a specialized type of
-                foster care that focuses on children who have experienced trauma or have emotional, psychological, or
-                behavioral challenges. These children often require a more intensive level of care and attention. At
-                Open Arms Foster Care, our{" "}
-                <strong className="font-bold text-pine">therapeutic foster care program in Oklahoma City</strong>{" "}
-                provides children with the emotional support and therapy they need to begin healing from the trauma
-                they have endured.
+                Foster care provides children who cannot safely remain with their biological families with a safe,
+                stable and supportive home. At Open Arms Foster Care, our foster care services in Oklahoma City help
+                children find caring foster families who can provide the attention, guidance and encouragement they
+                need during challenging times.
               </p>
               <p>
-                Foster parents in our therapeutic program receive specialized training to help them manage the complex
-                needs of children who may have experienced neglect, abuse, or abandonment. Our team of mental health
-                professionals works closely with both foster parents and children to ensure that emotional healing and
-                behavioral growth are prioritized.
+                We support foster parents throughout their fostering journey, from initial training and licensing to
+                welcoming a child into their home and providing ongoing care. Our team helps foster families understand
+                their responsibilities, access available resources and navigate the challenges of foster parenting.
+                Together, we work toward creating a nurturing environment where children feel safe, valued and
+                supported as they grow.
               </p>
             </div>
           </div>
@@ -143,7 +141,7 @@ export function TherapeuticFosterCare() {
           <p className="flex items-center gap-4 font-sans text-xl text-pine sm:text-2xl">
             <span aria-hidden className="h-px w-10 shrink-0 bg-leaf-deep/60" />
             <span>
-              The benefits of <strong className="font-bold">therapeutic foster care</strong> include:
+              The benefits of <strong className="font-bold">Open Arms foster care</strong> include:
             </span>
           </p>
         </div>
