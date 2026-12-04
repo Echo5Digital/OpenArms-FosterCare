@@ -2,8 +2,8 @@ import Image from "next/image";
 import { Reveal } from "@/components/ui/reveal";
 import { ScrollVideo } from "@/components/ui/scroll-video";
 
-const VIDEO_ID = "TAKbCOIbNF0";
-const VIDEO_TITLE = "Open Arms Initiative – Transforming Lives Through Mental Health & Foster Care Support";
+const VIDEO_ID = "306of9f6Q0U";
+const VIDEO_TITLE = "What is Foster Care? – Open Arms Foster Care";
 
 // the diagonal edge of the lighter panel, the same cut the service pages use behind their photos
 const slant = "[clip-path:polygon(40px_0,100%_0,100%_100%,0_100%)]";
